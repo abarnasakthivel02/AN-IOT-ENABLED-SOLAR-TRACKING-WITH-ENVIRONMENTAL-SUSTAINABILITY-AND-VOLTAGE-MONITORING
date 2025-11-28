@@ -1,0 +1,2 @@
+# AN-IOT-ENABLED-SOLAR-TRACKING-WITH-ENVIRONMENTAL-SUSTAINABILITY-AND-VOLTAGE-MONITORING
+Increasing energy demand exposes limits of fossil fuels. Solar energy offers a clean solution, but fixed panels lack efficiency. We built an IoT-based dual-axis tracker using sensors, motors, and Wi-Fi for real-time monitoring. It boosts efficiency by 30–40%, making solar power eco-friendly and cost-effective.
